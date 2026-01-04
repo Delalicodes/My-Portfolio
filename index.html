@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Delali - Full-Stack Developer Portfolio. Building modern, functional web applications with Laravel, JavaScript, Next.js, and Bootstrap">
+  <meta name="keywords"
+    content="Full-Stack Developer, Web Developer, Laravel, JavaScript, Next.js, Bootstrap, Portfolio, Ghana">
+  <title>Delali | Full-Stack Developer</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <img src="public/logo.png" alt="Delali" style="height: 40px;">
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+          <i class="fas fa-sun"></i>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-gradient hero-gradient-1"></div>
+      <div class="hero-gradient hero-gradient-2"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Available for opportunities
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm
+          <span class="hero-name">Delali</span>
+        </h1>
+
+        <div class="hero-typing">
+          <span class="typing-text" id="typingText"></span>
+        </div>
+
+        <p class="hero-description">
+          A passionate Full-Stack Developer focused on building modern, functional web applications.
+          I work across both frontend and backend, crafting seamless digital experiences.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-rocket"></i>
+            View My Work
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <i class="fas fa-envelope"></i>
+            Get in Touch
+          </a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://github.com/" target="_blank" class="social-link" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" class="social-link" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://twitter.com/" target="_blank" class="social-link" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="hero-image-wrapper">
+          <div class="hero-image-glow"></div>
+          <div class="hero-image-border"></div>
+          <div class="hero-image-inner">
+            <img src="public/image.jpeg" alt="Delali">
+          </div>
+        </div>
+
+        <div class="hero-floating-elements">
+          <div class="floating-element el-1">
+            <i class="fab fa-laravel" style="color: #ff2d20;"></i>
+            Laravel
+          </div>
+          <div class="floating-element el-2">
+            <i class="fab fa-react" style="color: #61dafb;"></i>
+            Next.js
+          </div>
+          <div class="floating-element el-3">
+            <i class="fab fa-bootstrap" style="color: #7952b3;"></i>
+            Bootstrap
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image reveal-left">
+          <div class="about-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c?w=600&h=750&fit=crop"
+              alt="Developer workspace">
+          </div>
+          <div class="about-pattern"></div>
+        </div>
+
+        <div class="about-content reveal-right">
+          <h3>About Me</h3>
+          <h2>Building Digital Solutions with <span class="gradient-text">Passion & Precision</span></h2>
+
+          <div class="about-text">
+            <p>
+              I'm a <strong>Full-Stack Developer</strong> based in <strong>Madina, Accra - Ghana</strong> with a deep
+              passion for creating web applications that are not only functional but also elegant and user-friendly. My
+              journey in tech has been driven by curiosity and a constant desire to learn and improve.
+            </p>
+            <p>
+              With strong experience in <strong>Laravel</strong>, <strong>JavaScript</strong>, <strong>Next.js</strong>,
+              and <strong>Bootstrap</strong>, I bridge the gap between frontend aesthetics and backend functionality. I
+              believe in writing clean, maintainable code and building solutions that make a real impact.
+            </p>
+            <p>
+              When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or
+              sharing knowledge with the developer community.
+            </p>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-number" data-count="10">10+</div>
+              <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-count="3">3+</div>
+              <div class="stat-label">Years Learning</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-count="15">15+</div>
+              <div class="stat-label">Technologies</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">What I Do</span>
+        <h2 class="section-title">My <span class="gradient-text">Tech Stack</span></h2>
+        <p class="section-description">
+          Here are the technologies and tools I work with to bring ideas to life
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Frontend -->
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">
+              <i class="fas fa-palette"></i>
+            </div>
+            <h3 class="skill-category-title">Frontend</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-icon"><i class="fab fa-html5" style="color: #e34c26;"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">HTML5</div>
+                <div class="skill-level">Semantic & Accessible</div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon"><i class="fab fa-css3-alt" style="color: #264de4;"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">CSS3</div>
+                <div class="skill-level">Animations & Layouts</div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon"><i class="fab fa-js" style="color: #f7df1e;"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">JavaScript</div>
+                <div class="skill-level">ES6+ & Modern APIs</div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon"><i class="fab fa-bootstrap" style="color: #7952b3;"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">Bootstrap</div>
+                <div class="skill-level">Responsive Design</div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon"><i class="fab fa-react" style="color: #61dafb;"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">Next.js</div>
+                <div class="skill-level">React Framework</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">
+              <i class="fas fa-server"></i>
+            </div>
+            <h3 class="skill-category-title">Backend</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-icon"><i class="fab fa-laravel" style="color: #ff2d20;"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">Laravel</div>
+                <div class="skill-level">MVC & API Development</div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon"><i class="fab fa-php" style="color: #777bb4;"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">PHP</div>
+                <div class="skill-level">OOP & Modern PHP</div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon"><i class="fas fa-database" style="color: #00758f;"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">MySQL</div>
+                <div class="skill-level">Database Design</div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon"><i class="fab fa-node-js" style="color: #339933;"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">Node.js</div>
+                <div class="skill-level">Server-side JavaScript</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h3 class="skill-category-title">Tools & Others</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-icon"><i class="fab fa-git-alt" style="color: #f05032;"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">Git</div>
+                <div class="skill-level">Version Control</div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon"><i class="fab fa-github"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">GitHub</div>
+                <div class="skill-level">Collaboration</div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon"><i class="fas fa-terminal" style="color: #4ec9b0;"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">Command Line</div>
+                <div class="skill-level">Shell & Scripting</div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon"><i class="fab fa-npm" style="color: #cb3837;"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">NPM</div>
+                <div class="skill-level">Package Management</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">My Work</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-description">
+          A selection of projects that showcase my skills and passion for development
+        </p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 - Young Experts Group -->
+        <div class="project-card reveal">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop"
+              alt="Young Experts Group">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://youngexpertsgroup.com" target="_blank" class="project-link" aria-label="View Live">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-category">Educational Platform</span>
+            <h3 class="project-title">Young Experts Group</h3>
+            <p class="project-description">
+              An educational tech platform empowering young minds with 21st-century skills in coding, digital marketing,
+              graphics design, entrepreneurship, and AI.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Laravel</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=400&fit=crop"
+              alt="Job Board Application">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View Live">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+                <a href="#" class="project-link" aria-label="View Code">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-category">Web Application</span>
+            <h3 class="project-title">Job Board Platform</h3>
+            <p class="project-description">
+              A job listing platform connecting employers with job seekers, featuring search filters and application
+              tracking.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Laravel</span>
+              <span class="tech-tag">Next.js</span>
+              <span class="tech-tag">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card reveal">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop"
+              alt="Analytics Dashboard">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View Live">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+                <a href="#" class="project-link" aria-label="View Code">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-category">Dashboard</span>
+            <h3 class="project-title">Analytics Dashboard</h3>
+            <p class="project-description">
+              Real-time analytics dashboard with interactive charts, data visualization, and customizable reports.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Chart.js</span>
+              <span class="tech-tag">PHP</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card reveal">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop"
+              alt="Task Management App">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View Live">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+                <a href="#" class="project-link" aria-label="View Code">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-category">Productivity</span>
+            <h3 class="project-title">Task Management App</h3>
+            <p class="project-description">
+              A collaborative task management tool with drag-and-drop interface, team features, and progress tracking.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Next.js</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">MongoDB</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">My Journey</span>
+        <h2 class="section-title">Experience & <span class="gradient-text">Learning</span></h2>
+        <p class="section-description">
+          A timeline of my growth as a developer and key milestones
+        </p>
+      </div>
+
+      <div class="timeline">
+        <!-- Timeline Item 1 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2025 - Present</span>
+            <h3 class="timeline-title">Full-Stack Development</h3>
+            <p class="timeline-subtitle">Self-Directed Learning & Projects</p>
+            <p class="timeline-description">
+              Building complete web applications from scratch. Focusing on Laravel ecosystem, Next.js, modern
+              JavaScript, and creating production-ready applications.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2024</span>
+            <h3 class="timeline-title">Backend Development</h3>
+            <p class="timeline-subtitle">Laravel & PHP Mastery</p>
+            <p class="timeline-description">
+              Deep dive into backend development with Laravel. Learned MVC architecture, database design, authentication
+              systems, and API development.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 3 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2023</span>
+            <h3 class="timeline-title">Frontend Foundations</h3>
+            <p class="timeline-subtitle">HTML, CSS, JavaScript & Bootstrap</p>
+            <p class="timeline-description">
+              Started my web development journey. Mastered HTML5, CSS3, JavaScript fundamentals, and responsive design
+              with Bootstrap.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 4 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2022</span>
+            <h3 class="timeline-title">Programming Beginnings</h3>
+            <p class="timeline-subtitle">First Lines of Code</p>
+            <p class="timeline-description">
+              Discovered the world of programming. Started learning basic programming concepts, problem-solving, and
+              algorithmic thinking.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Get In Touch</span>
+        <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+        <p class="section-description">
+          Have a project in mind or just want to connect? I'd love to hear from you!
+        </p>
+      </div>
+
+      <div class="contact-content reveal">
+        <div class="contact-methods">
+          <div class="contact-method">
+            <div class="contact-method-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-method-text">
+              <span>Email</span>
+              <a href="mailto:tsatsudelali@gmail.com">tsatsudelali@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-method-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div class="contact-method-text">
+              <span>Phone</span>
+              <a href="tel:+233558858397">+233 558 858 397</a>
+            </div>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-method-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-method-text">
+              <span>Location</span>
+              <p>Madina, Accra - Ghana</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-cta">
+          <p>Ready to start a project? Send me an email!</p>
+          <a href="mailto:tsatsudelali@gmail.com?subject=Project%20Inquiry" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i>
+            Send Email
+          </a>
+        </div>
+
+        <div class="contact-social">
+          <a href="https://github.com/" target="_blank" class="social-link" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" class="social-link" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://twitter.com/" target="_blank" class="social-link" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">
+        © 2026 <span>Delali</span>. Crafted with passion and code.
+      </p>
+      <div class="footer-links">
+        <a href="#home" class="footer-link">Home</a>
+        <a href="#about" class="footer-link">About</a>
+        <a href="#projects" class="footer-link">Projects</a>
+        <a href="#contact" class="footer-link">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
